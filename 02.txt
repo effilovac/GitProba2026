@@ -1,0 +1,2 @@
+Drugi dokument pushan na Github.
+Pullamo ga na local master.
