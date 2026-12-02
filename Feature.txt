@@ -1,2 +1,2 @@
-This is a new branch in Effilovac Git Repositiry.
+This is a new branch in Effilovac Git Repository.
 It comes in handy for new features to my code. 
